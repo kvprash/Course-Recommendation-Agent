@@ -1,3 +1,4 @@
+
 import argparse
 import json
 import os
@@ -140,6 +141,7 @@ CATALOGUE = [
         "description": "Package and run apps in containers.",
     },
 ]
+
 
 GOAL_TARGETS = {
     "data scientist":       "ml-101",  
@@ -370,7 +372,7 @@ def save_result(profile: dict, plan: List[dict], explanation: dict,
         "saved_at": datetime.now().isoformat(timespec="seconds"),
         "mode": "live" if LLM().is_live() else "mock",
     }
-    out_path.write_text(json.dumps(result, indent=2, ensure_ascii=False))
+    out_path.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
     return out_path
 
 

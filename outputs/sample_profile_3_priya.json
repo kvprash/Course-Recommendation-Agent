@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "name": "Priya",
+    "background": "Physics undergrad, has used Python for coursework",
+    "goal": "Become a machine learning engineer",
+    "known_skills": ["python", "statistics", "numpy"]
+  },
+  "plan": [
+    {
+      "order": 1,
+      "id": "py-oop",
+      "title": "Object-Oriented Python",
+      "level": "intermediate",
+      "hours": 8,
+      "skills": ["oop", "classes", "objects", "python"],
+      "prereqs": ["py-101"],
+      "description": "Write reusable, organized code with classes and objects."
+    },
+    {
+      "order": 2,
+      "id": "ml-101",
+      "title": "Intro to Machine Learning",
+      "level": "intermediate",
+      "hours": 20,
+      "skills": ["machine learning", "scikit-learn", "regression", "classification"],
+      "prereqs": ["py-101", "stats-101"],
+      "description": "Build and evaluate your first ML models with scikit-learn."
+    },
+    {
+      "order": 3,
+      "id": "ml-deep",
+      "title": "Deep Learning with PyTorch",
+      "level": "advanced",
+      "hours": 30,
+      "skills": ["deep learning", "neural networks", "pytorch", "computer vision"],
+      "prereqs": ["ml-101", "py-oop"],
+      "description": "Build and train neural networks using PyTorch."
+    }
+  ],
+  "explanation": {
+    "steps": [
+      {
+        "course_id": "py-oop",
+        "why_for_this_student": "Your Python is solid for scripts and homework, but ML code in industry is written as reusable classes and modules. OOP is the missing piece between academic and production Python.",
+        "what_you_will_be_able_to_do": "Design clean Python classes, organize larger codebases, and read open-source ML code without getting lost.",
+        "connection_to_goal": "Modern deep learning libraries like PyTorch expect you to understand classes and inheritance — it is a prerequisite for the deep learning step."
+      },
+      {
+        "course_id": "ml-101",
+        "why_for_this_student": "You already have the math (statistics) and the language (Python). This course turns those into your first working ML models — the core skill of the role you want.",
+        "what_you_will_be_able_to_do": "Train, evaluate, and tune regression and classification models with scikit-learn on real datasets.",
+        "connection_to_goal": "This is the central skill of an ML engineer — most of the job is building and validating models like these."
+      },
+      {
+        "course_id": "ml-deep",
+        "why_for_this_student": "This is the advanced capstone that takes you from 'classical ML' to 'ML engineer' — neural networks and PyTorch are required for most modern ML roles.",
+        "what_you_will_be_able_to_do": "Build, train, and evaluate neural networks for tasks like image classification, and contribute to deep learning projects.",
+        "connection_to_goal": "After this you can credibly target 'machine learning engineer' roles and have the full beginner-to-advanced path behind you."
+      }
+    ]
+  },
+  "saved_at": "2025-01-15T10:34:00",
+  "mode": "live"
+}

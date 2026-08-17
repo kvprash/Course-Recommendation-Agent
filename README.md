@@ -154,31 +154,7 @@ You can also simply run the program without an API key and it will automatically
 
 ## AI Mode
 
-To enable real LLM-generated explanations, set the `OPENAI_API_KEY` environment variable.
-
-### Windows PowerShell
-
-```powershell
-$env:OPENAI_API_KEY="your_api_key_here"
-$env:OPENAI_MODEL="gpt-4o-mini"
-
-python course_agent.py --all
-```
-
-### Mac / Linux
-
-```bash
-export OPENAI_API_KEY="your_api_key_here"
-export OPENAI_MODEL="gpt-4o-mini"
-
-python course_agent.py --all
-```
-
-The code uses the OpenAI Python client and also supports an optional `OPENAI_BASE_URL`, allowing an OpenAI-compatible API provider to be used.
-
----
-
-## Using Groq
+Using Groq
 
 Because the project uses the OpenAI-compatible client, you can configure an OpenAI-compatible endpoint such as Groq.
 
@@ -187,7 +163,7 @@ Because the project uses the OpenAI-compatible client, you can configure an Open
 ```powershell
 $env:OPENAI_API_KEY="gsk_your_key_here"
 $env:OPENAI_BASE_URL="https://api.groq.com/openai/v1"
-$env:OPENAI_MODEL="llama-3.1-8b-instant"
+$env:OPENAI_MODEL="groq/compound"
 python course_agent.py
 ```
 
@@ -196,7 +172,7 @@ python course_agent.py
 ```bash
 export OPENAI_API_KEY="gsk_your_key_here"
 export OPENAI_BASE_URL="https://api.groq.com/openai/v1"
-export OPENAI_MODEL="llama-3.1-8b-instant"
+export OPENAI_MODEL="groq/compound"
 python course_agent.py
 ```
 

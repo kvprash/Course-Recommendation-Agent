@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "name": "Maya",
+    "background": "Marketing coordinator, no coding background",
+    "goal": "Become a data analyst",
+    "known_skills": ["excel", "reports"]
+  },
+  "plan": [
+    {
+      "order": 1,
+      "id": "py-101",
+      "title": "Python Basics",
+      "level": "beginner",
+      "hours": 12,
+      "skills": ["python", "programming basics", "variables", "loops"],
+      "prereqs": [],
+      "description": "Variables, loops, functions, and your first Python programs."
+    },
+    {
+      "order": 2,
+      "id": "stats-101",
+      "title": "Statistics Fundamentals",
+      "level": "beginner",
+      "hours": 14,
+      "skills": ["statistics", "probability", "distributions", "hypothesis testing"],
+      "prereqs": [],
+      "description": "The math you actually need for data science."
+    },
+    {
+      "order": 3,
+      "id": "py-data",
+      "title": "Python for Data",
+      "level": "beginner",
+      "hours": 10,
+      "skills": ["pandas", "numpy", "data analysis", "csv"],
+      "prereqs": ["py-101"],
+      "description": "Use pandas and numpy to load, clean, and explore data."
+    }
+  ],
+  "explanation": {
+    "steps": [
+      {
+        "course_id": "py-101",
+        "why_for_this_student": "Coming from a marketing background with only Excel, Python is the single most valuable first skill — every other step in the path assumes you can write basic code.",
+        "what_you_will_be_able_to_do": "Write small Python scripts, work with variables, loops, and functions, and read other people's data-analysis code without fear.",
+        "connection_to_goal": "Data analysts use Python daily for cleaning and exploring data — this is the foundation for everything that follows."
+      },
+      {
+        "course_id": "stats-101",
+        "why_for_this_student": "Excel gives you a feel for numbers, but a data analyst needs to know what a distribution actually means, what a p-value tells you, and when a result is real vs. noise.",
+        "what_you_will_be_able_to_do": "Read and write basic statistics, understand experimental results, and avoid the most common analysis mistakes.",
+        "connection_to_goal": "Almost every interview question and real-world analysis depends on statistics — it is the second pillar of data work after Python."
+      },
+      {
+        "course_id": "py-data",
+        "why_for_this_student": "This is the bridge from 'I can write Python' to 'I can do data analysis in Python' — exactly the day-to-day skill a data analyst needs.",
+        "what_you_will_be_able_to_do": "Load a CSV into pandas, clean missing values, group and aggregate data, and produce charts and summary tables.",
+        "connection_to_goal": "After this course you can credibly call yourself a data analyst — you will have the core workflow used in entry-level analyst roles."
+      }
+    ]
+  },
+  "saved_at": "2025-01-15T10:30:00",
+  "mode": "live"
+}

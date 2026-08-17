@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "name": "Diego",
+    "background": "Self-taught JavaScript hobbyist, built small websites",
+    "goal": "Become a frontend developer",
+    "known_skills": ["html", "css", "javascript"]
+  },
+  "plan": [
+    {
+      "order": 1,
+      "id": "git-101",
+      "title": "Git & GitHub",
+      "level": "beginner",
+      "hours": 4,
+      "skills": ["git", "github", "version control"],
+      "prereqs": [],
+      "description": "Track code changes and collaborate with GitHub."
+    },
+    {
+      "order": 2,
+      "id": "js-101",
+      "title": "JavaScript Basics",
+      "level": "beginner",
+      "hours": 14,
+      "skills": ["javascript", "dom", "web", "frontend"],
+      "prereqs": ["html-css"],
+      "description": "Make web pages interactive with JavaScript."
+    },
+    {
+      "order": 3,
+      "id": "react-101",
+      "title": "React Fundamentals",
+      "level": "intermediate",
+      "hours": 18,
+      "skills": ["react", "frontend", "components", "spa"],
+      "prereqs": ["js-101"],
+      "description": "Build modern single-page apps with React."
+    }
+  ],
+  "explanation": {
+    "steps": [
+      {
+        "course_id": "git-101",
+        "why_for_this_student": "You can already build small websites, but every real frontend job expects you to use Git for version control and GitHub for collaboration. This is the smallest, fastest gap to close first.",
+        "what_you_will_be_able_to_do": "Commit, branch, merge, and open pull requests on GitHub — the daily workflow of every professional developer.",
+        "connection_to_goal": "Frontend teams live in GitHub. Without it, you can't contribute to a real codebase."
+      },
+      {
+        "course_id": "js-101",
+        "why_for_this_student": "Even though you already know some JavaScript, formalising DOM manipulation and modern JS patterns will close the gap between hobby scripts and production code.",
+        "what_you_will_be_able_to_do": "Build interactive web pages confidently, manipulate the DOM, and structure larger JavaScript programs.",
+        "connection_to_goal": "React is built on top of modern JavaScript — you need this foundation before the next step."
+      },
+      {
+        "course_id": "react-101",
+        "why_for_this_student": "This is the final step into a real frontend role — React is the most in-demand frontend framework in the industry today.",
+        "what_you_will_be_able_to_do": "Build component-based single-page applications and contribute to a React codebase.",
+        "connection_to_goal": "After this you can apply for entry-level frontend developer positions with confidence."
+      }
+    ]
+  },
+  "saved_at": "2025-01-15T10:32:00",
+  "mode": "live"
+}
