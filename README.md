@@ -6,6 +6,35 @@ Built for the **24-hour AI Agent Challenge**.
 
 ---
 
+## Prerequisites
+
+* **Python 3.9 or higher** ([download here](https://www.python.org/downloads/))
+* **pip** (comes with Python)
+
+That's all you need. The `openai` Python library is installed automatically via `pip install -r requirements.txt`.
+
+For **AI mode**, you'll also need:
+* A free API key from [Groq](https://console.groq.com/keys) (no credit card required)
+
+
+## First-time setup
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/kvprash/Course-Recommendation-Agent.git
+cd Course-Recommendation-Agent
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run in mock mode (no API key needed)
+python course_agent.py --mock
+```
+
+If you see a learning path printed to the terminal, everything works. Now set up AI mode (see below).
+
+---
+
 ## What the agent does
 
 1. Takes a student's **name, background, goal, and known skills**.
@@ -424,7 +453,6 @@ course-recommendation-agent/
 ├── course_agent.py
 ├── requirements.txt
 ├── README.md
-└──.env
 └── outputs/
     ├── maya_*.json
     ├── diego_*.json
